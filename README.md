@@ -13,7 +13,7 @@ mission-critical web platforms — mostly in public health and scientific resear
 - **Stack**: PHP · Symfony components · MySQL/MariaDB · PostgreSQL · Solr · Elasticsearch · Docker · Git
 
 ### Highlights
-- 🏅 Part of the team behind **Arca Dados (Fiocruz)**, the first CoreTrustSeal-certified
+- 🏅 Sole developer on the team behind **Arca Dados (Fiocruz)**, the first CoreTrustSeal-certified
   research data repository in Brazil and Latin America (2024); built its whole front end
 - 📚 Migrated Fiocruz's journals portal to Drupal 10/11, syncing 24,578 articles from OJS & SciELO
 - 💼 Built a custom financial ERP on Drupal 10 (2,000+ monthly transactions, full audit trails)
