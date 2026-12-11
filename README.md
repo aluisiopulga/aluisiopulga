@@ -12,7 +12,7 @@ mission-critical web platforms — mostly in public health and scientific resear
 - **Data pipelines**: REST API ingestion from OJS and SciELO, deduplication, Drupal Feeds
 - **Usability & accessibility**: WCAG and user-centered design; trained in 2008 (iLearning) and
   following the field's evolution ever since
-- **Stack**: PHP · Symfony components · MySQL/MariaDB · PostgreSQL · Solr · Elasticsearch · Docker · Git
+- **Stack**: PHP · Symfony components · MySQL/MariaDB · PostgreSQL · Solr · Elasticsearch · Docker · Git · JavaScript / AJAX
 
 ### Highlights
 - 🏅 Sole developer on the team behind **Arca Dados (Fiocruz)**, the first CoreTrustSeal-certified
