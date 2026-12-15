@@ -12,7 +12,7 @@ mission-critical web platforms — mostly in public health and scientific resear
 - **Data pipelines**: REST API ingestion from OJS and SciELO, deduplication, Drupal Feeds
 - **UX, Usability & accessibility**: WCAG and user-centered design; trained in 2008 (iLearning) and
   following the field's evolution ever since
-- **Stack**: PHP · Symfony components · MySQL/MariaDB · PostgreSQL · Solr · Elasticsearch · Docker · WSL2 · Git · JavaScript / AJAX
+- **Stack**: PHP · Symfony components · MySQL/MariaDB · PostgreSQL · Solr · Elasticsearch · Docker · WSL2 · Git · JavaScript / AJAX · TypeScript · Node.js · Angular · Twig · R (Shiny)
 
 ### Highlights
 - 🏅 Sole developer on the team behind **Arca Dados (Fiocruz)**, the first CoreTrustSeal-certified
@@ -21,6 +21,8 @@ mission-critical web platforms — mostly in public health and scientific resear
 - 📚 Migrated Fiocruz's journals portal to Drupal 10/11, syncing 24,578 articles from OJS & SciELO;
   still responsible for it
 - 🧬 Responsible for Fiocruz's Biobanco COVID-19 platform
+- 📊 Built the interface (SCSS/CSS, HTML, JavaScript) and parts of the R code of FluxSUS, an R/Shiny
+  situation room on climate events and hospital admissions (Fiocruz)
 - 💼 Built, and still maintain as its sole developer, a custom financial ERP on Drupal 10
   (2,000+ monthly transactions, full audit trails)
 
